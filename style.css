@@ -1,0 +1,47 @@
+/* Reset & General */
+* { margin:0; padding:0; box-sizing:border-box; font-family: 'Arial', sans-serif; }
+body { background:#f9f9f9; color:#4a4a4a; line-height:1.6; }
+
+/* Sections */
+.section { padding:60px 20px; margin:20px auto; max-width:1000px; background:#ffffff; border-radius:15px; box-shadow:0 6px 20px rgba(0,0,0,0.05); }
+
+/* Headings */
+h1 { font-size:36px; color:#0d6b6b; margin-bottom:15px; text-align:center; }
+h2 { color:#0d6b6b; margin-bottom:25px; text-align:center; }
+
+/* Navbar */
+header { background:#ffffff; box-shadow:0 3px 10px rgba(0,0,0,0.08); position:sticky; top:0; z-index:10; }
+nav { display:flex; justify-content:space-between; align-items:center; padding:15px 50px; }
+nav .logo { font-size:24px; font-weight:bold; color:#0d6b6b; }
+.nav-links { list-style:none; display:flex; gap:20px; }
+.nav-links a { text-decoration:none; color:#4a4a4a; font-weight:bold; transition:0.3s; }
+.nav-links a:hover { color:#0d6b6b; }
+
+/* Buttons */
+.btn { padding:12px 25px; background:#0d6b6b; color:#fff; border:none; border-radius:6px; cursor:pointer; margin-top:5px; font-weight:bold; transition:0.3s; }
+.btn:hover { background:#095353; transform:scale(1.05); }
+
+/* Home Section */
+.home { background: linear-gradient(135deg,#e0f7f7,#ffffff); border-radius:15px; }
+.home-content { max-width:800px; margin:auto; text-align:center; padding:50px 20px; }
+.home-content p { margin:10px 0; font-size:18px; color:#4a4a4a; }
+
+/* Display Cards */
+.display-card { margin-top:20px; padding:20px; background:#fdfdfd; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.06); }
+
+/* Skills Grid */
+.skills-grid { display:flex; flex-wrap:wrap; gap:12px; margin-top:20px; }
+.skills-grid .skill { background:#e0f7f7; padding:12px 18px; border-radius:8px; color:#0d6b6b; font-weight:bold; transition:0.3s; }
+.skills-grid .skill:hover { background:#c0f0f0; }
+
+/* Projects Grid */
+.projects-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:25px; margin-top:20px; }
+.project-card { background:#fdfdfd; padding:18px; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.06); transition:0.3s; }
+.project-card:hover { transform:translateY(-5px); box-shadow:0 8px 20px rgba(0,0,0,0.1); }
+
+/* Lists for Certificates, Achievements, Hobbies */
+.list-display { margin-top:20px; list-style:disc; padding-left:25px; color:#4a4a4a; }
+
+/* Form Inputs */
+input, textarea { width:100%; padding:14px; margin-bottom:12px; border:1px solid #ccc; border-radius:8px; font-size:16px; transition:0.3s; }
+input:focus, textarea:focus { border-color:#0d6b6b; outline:none; box-shadow:0 0 5px rgba(13,107,107,0.3); }

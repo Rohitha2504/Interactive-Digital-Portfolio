@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header>
+    <nav>
+      <div class="logo">Portfolio</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="home section">
+  <div class="home-content">
+    <h1>Welcome to My Interactive Portfolio</h1>
+    <h2>Hello, I'm <span class="highlight">Your Name</span></h2>
+    <p>
+      Explore my skills, projects, achievements, and more. Enter your details below to create your personalized professional portfolio.  
+      Perfect for showcasing your work as a fresher or aspiring developer.
+    </p>
+  <!-- About Section -->
+  <section id="about" class="about section">
+    <h2>About Me</h2>
+    <form id="aboutForm">
+      <textarea id="aboutDesc" placeholder="Enter About Yourself" rows="3" required></textarea>
+      <button type="submit" class="btn">Set About Info</button>
+    </form>
+    <div id="aboutDisplay" class="display-card"></div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills section">
+    <h2>Skills</h2>
+    <form id="skillsForm">
+      <input type="text" id="skillInput" placeholder="Enter Skill" required>
+      <button type="submit" class="btn">Add Skill</button>
+    </form>
+    <div class="skills-grid" id="skillsDisplay"></div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects section">
+    <h2>Projects</h2>
+    <form id="projectForm">
+      <input type="text" id="projectTitle" placeholder="Project Title" required>
+      <textarea id="projectDesc" placeholder="Project Description" rows="3" required></textarea>
+      <button type="submit" class="btn">Add Project</button>
+    </form>
+    <div class="projects-grid" id="projectsDisplay"></div>
+  </section>
+
+  <!-- Certificates Section -->
+  <section id="certificates" class="certificates section">
+    <h2>Certificates</h2>
+    <form id="certificateForm">
+      <input type="text" id="certificateInput" placeholder="Certificate Name" required>
+      <button type="submit" class="btn">Add Certificate</button>
+    </form>
+    <ul id="certificatesDisplay" class="list-display"></ul>
+  </section>
+
+  <!-- Achievements Section -->
+  <section id="achievements" class="achievements section">
+    <h2>Achievements</h2>
+    <form id="achievementForm">
+      <input type="text" id="achievementInput" placeholder="Achievement" required>
+      <button type="submit" class="btn">Add Achievement</button>
+    </form>
+    <ul id="achievementsDisplay" class="list-display"></ul>
+  </section>
+
+  <!-- Hobbies Section -->
+  <section id="hobbies" class="hobbies section">
+    <h2>Hobbies</h2>
+    <form id="hobbiesForm">
+      <input type="text" id="hobbyInput" placeholder="Hobby" required>
+      <button type="submit" class="btn">Add Hobby</button>
+    </form>
+    <ul id="hobbiesDisplay" class="list-display"></ul>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact section">
+    <h2>Contact</h2>
+    <form id="contactForm">
+      <input type="text" id="contactName" placeholder="Your Name" required>
+      <input type="email" id="contactEmail" placeholder="Your Email" required>
+      <textarea id="contactMessage" placeholder="Your Message" rows="3" required></textarea>
+      <button type="submit" class="btn">Add Contact Info</button>
+    </form>
+    <div id="contactDisplay" class="display-card"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Interactive Portfolio. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
